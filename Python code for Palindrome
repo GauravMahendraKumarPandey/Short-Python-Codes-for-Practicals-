@@ -1,0 +1,5 @@
+g = (input("Enter the word : "))
+if g==g[::-1]:
+  print("Given word is a Palindrome.")
+else:
+  print("It is not a Palindrome.")
