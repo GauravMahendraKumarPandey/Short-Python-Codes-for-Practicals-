@@ -1,0 +1,8 @@
+import turtle
+
+src = turtle.Screen()
+g = turtle.Turtle()
+
+for i in range (5):
+  g.forward(100)
+  g.right(144)
